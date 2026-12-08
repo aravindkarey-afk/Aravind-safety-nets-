@@ -2,6 +2,7 @@ import { Helmet } from '@dr.pogodin/react-helmet';
 import { useEffect, type ReactElement } from 'react';
 import { ScrollRestoration } from 'react-router';
 
+import GaPageViewTracker from '@/components/GaPageViewTracker';
 import Footer from '@/layouts/parts/Footer';
 import Header from '@/layouts/parts/Header';
 import Website from '@/layouts/Website';
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <meta name="keywords" content="Safety Nets in Hyderabad, Pigeon Nets in Hyderabad, Invisible Grills in Hyderabad, Balcony Safety Nets, Children Safety Nets, Bird Protection Nets, Duct Area Safety Nets, Mesh Doors, Cloth Hangers, Aravind Safety Nets" />
       </Helmet>
       <ScrollRestoration />
+      <GaPageViewTracker />
       <Header />
       {children}
       <Footer />

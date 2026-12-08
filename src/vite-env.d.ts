@@ -19,6 +19,9 @@ interface ImportMeta {
 
 interface Window {
   __airoEditModeActive?: boolean
+  /** Google tag (gtag.js) — installed by the inline snippet in index.html. */
+  gtag?: (...args: unknown[]) => void
+  dataLayer?: unknown[]
 }
 
 declare module 'virtual:format-overrides' {
